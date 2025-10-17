@@ -1,0 +1,26 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.6.0
+python-dotenv==1.0.1
+
+# LLM Providers (Gemini only)
+google-generativeai==0.3.2
+
+# LangChain and RAG components
+# We use LangChain components primarily for utility (Text Splitter, Loaders)
+langchain==0.1.4
+langchain-community==0.0.16
+
+# Vector store and embeddings
+faiss-cpu==1.7.4
+sentence-transformers==2.3.1
+
+# Document processing
+pypdf==4.0.1
+python-docx==1.1.0
+
+# Cleanup/Removal Notes:
+# - Removed 'anthropic' package.
+# - Removed specific versions from your original file where they were overly restrictive.
